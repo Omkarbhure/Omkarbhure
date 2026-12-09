@@ -1,9 +1,8 @@
-# omkar.sketch
 <div align="center">
  
-# 🚀 Omkar Bhure | Generative AI Intern & Developer
+# 🚀 Omkar Bhure | Developer
  
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Generative+AI+Intern;Python+Developer;Web+Development+Learner;Building+with+AI" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Software+Developer;Web+Developer;Python+Programmer;Always+Learning" alt="Typing SVG" />
  
 </div>
  
@@ -24,19 +23,19 @@
 ### 💫 About Me
  
 🔭 **Currently Working On**  
-My Generative AI internship, with hands-on tasks in prompting and model settings.
+Web and software projects that strengthen my programming skills.
  
 👯 **Looking to Collaborate On**  
-Beginner-friendly AI projects, web apps and open source.
+Web apps, Python projects and open source.
  
 🌱 **Currently Learning**  
-Generative AI, prompt engineering, Python and web development.
+Web development, Python, databases and AI tools.
  
 💬 **Ask Me About**  
-Prompts, temperature settings and AI tools.
+Python, web development and Git.
  
 ⚡ **Fun Fact**  
-I like testing one prompt many ways to see what changes.
+I learn best by building things and trying them out.
  
 <br clear="right"/>
  
