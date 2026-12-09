@@ -72,23 +72,4 @@ Python, web development and Git.
  
 ---
  
-## 🔝 Top Contributed Repo
- 
-<div align="center">
- 
-![Top repos](https://github-contributor-stats.vercel.app/api?username=GITHUB_USERNAME&limit=5&theme=radical&combine_all_yearly_contributions=true)
- 
-</div>
- 
----
- 
-<div align="center">
- 
-### 💼 Open for Opportunities | Let's Build Something Amazing Together! 🚀
- 
-![Visitors](https://visitcount.itsvg.in/api?id=GITHUB_USERNAME&icon=2&color=6)
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&animation=twinkling" width="100%"/>
- 
-</div>
  
