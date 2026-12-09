@@ -34,8 +34,6 @@ Web development, Python, databases and AI tools.
 💬 **Ask Me About**  
 Python, web development and Git.
  
-⚡ **Fun Fact**  
-I learn best by building things and trying them out.
  
 <br clear="right"/>
  
@@ -60,7 +58,7 @@ I learn best by building things and trying them out.
  
 ---
  
-## 📊 GitHub Stats
+
  
 <div align="center">
  
@@ -69,26 +67,6 @@ I learn best by building things and trying them out.
 ![Streak](https://nirzak-streak-stats.vercel.app/?user=GITHUB_USERNAME&theme=radical&hide_border=true)
  
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GITHUB_USERNAME&theme=radical&hide_border=true&layout=compact)
- 
-</div>
- 
----
- 
-## 🏆 GitHub Trophies
- 
-<div align="center">
- 
-![Trophies](https://github-profile-trophy.vercel.app/?username=GITHUB_USERNAME&theme=radical&no-frame=true&margin-w=4&row=1)
- 
-</div>
- 
----
- 
-## ✍️ Random Dev Quote
- 
-<div align="center">
- 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
  
 </div>
  
