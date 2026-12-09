@@ -58,18 +58,5 @@ Python, web development and Git.
  
 ---
  
-
- 
-<div align="center">
- 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=GITHUB_USERNAME&theme=radical&hide_border=true&include_all_commits=true)
- 
-![Streak](https://nirzak-streak-stats.vercel.app/?user=GITHUB_USERNAME&theme=radical&hide_border=true)
- 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GITHUB_USERNAME&theme=radical&hide_border=true&layout=compact)
- 
-</div>
- 
----
  
  
