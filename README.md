@@ -61,25 +61,16 @@ class Omkar:
 
 <img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="divider" />
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="32" alt="fire" /> GitHub Stats
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="32" alt="fire" /> GitHub Streak
 
 <div align="center">
 
-<img height="170" src="./profile/stats.svg" alt="GitHub stats" />
-<img height="170" src="./profile/top-langs.svg" alt="Top languages" />
 
-<br/>
 
 <img src="https://streak-stats.demolab.com?user=Omkarbhure&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Omkarbhure&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
 
 </div>
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="32" alt="sparkles" /> Contribution Snake
-
-<div align="center">
-  <img width="100%" src="./profile/snake.svg" alt="Snake eating my contributions" />
-</div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:2C5364,100:0F2027&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=26&fontColor=ffffff&animation=twinkling&fontAlignY=72" alt="Footer" />
